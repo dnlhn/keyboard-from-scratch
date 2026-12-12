@@ -15,7 +15,10 @@ One additional public-API test reproduced a held key failing to release after ch
 
 The library models fixed hysteresis, rapid trigger, linear two-point calibration in either sensor polarity, and optional opposing-key resolution. The demo feeds synthetic travel directly, bypassing calibration and the pair resolver. The 3.5 mm travel limit, 0.1 mm rest zone, 1.5 mm actuation and 0.2 mm rapid deltas are software assumptions. Validate external settings before accepting them. Keep opposing-key resolution disabled by default when integrating it. USB HID, scanning, split transport, persistence, VIA and browser configuration are unimplemented.
 
-## Next milestone — four keys
+## Rev B — controlled four-key evaluation
+
+The [electrical study](hardware/four-key/README.md) and [validation matrix](hardware/four-key/STATUS.md) cover the candidate parts and host-tested scan protocol. The following physical checks remain open.
+
 
 1. Verify the exact KS-33D drawing, cap/stabilizer interfaces, magnet clearance and sensor orientation on adjacent 19.05 mm positions and a stabilized key. Record actual fit before committing footprints.
 2. Evaluate the proposed DRV5055 variant, mux, 16-bit SPI ADC, voltage reference and supplies. The starter suggests at least 500 kSPS. Check signal range, saturation and settling on a four-channel bench setup with an RP2350 development board.

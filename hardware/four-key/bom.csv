@@ -1,0 +1,14 @@
+references,quantity,schematic_value,manufacturer,part_number,footprint,qualification
+U1 U2 U3 U4,4,DRV5055A4QDBZR,TI,DRV5055A4QDBZR,Bench:DBZ0003A,verify 55A4 underside orientation and die gap
+U5,1,ADS8167IRHBT,TI,ADS8167IRHBT,Bench:RHB0032E,check pad 33 filled vias and stencil
+U6,1,TPS3808G50DBVR,TI,TPS3808G50DBVR,Package_TO_SOT_SMD:SOT-23-6,verify threshold and detection delay
+J1,1,Pico 2 / header view,Raspberry Pi,Pico 2 with headers,Module:RaspberryPi_Pico_Common_THT,verify header mating and silicon revision
+C1 C2 C3 C4 C15,5,100 nF,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50 V 10%
+C5 C6 C7 C8,4,1 nF C0G 5%,TDK,C1608C0G1H102J080AA,Capacitor_SMD:C_0603_1608Metric,C0G 50 V 5%
+C9 C10 C13 C14,4,2.2 uF,TDK,C2012X7R1E225K125AE,Capacitor_SMD:C_0805_2012Metric,X7R 25 V 10% verify effective >=1 uF and startup
+C11,1,22 uF 16 V,TDK,C3225X7R1C226M250AC,Capacitor_SMD:C_1210_3225Metric,X7R 16 V 20% HOLD pending ESR ESL and reference test
+C12,1,1 uF,TDK,C2012X7R1C105K125AA,Capacitor_SMD:C_0805_2012Metric,X7R 16 V 10% verify HALF stability
+R1 R2 R3 R4,4,100R 1%,Yageo,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,1%
+R5 R6 R7 R8 R9 R10,6,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1%
+R11,1,0R link,Yageo,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,fit for direct drive
+TP1 TP2 TP3 TP4 TP5 TP6 TP7 TP8 TP9 TP10 TP11 TP12 TP13 TP14 TP15 TP16 TP17 TP18 TP19 TP20 TP21 TP22 TP23 TP24 TP25 TP26 TP27 TP28 TP29 TP30,30,*,PCB,copper only,TestPoint:TestPoint_Pad_D1.0mm,sense only

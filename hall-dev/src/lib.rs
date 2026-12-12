@@ -1,4 +1,5 @@
 #![no_std]
+pub mod ads8167;
 
 pub const KEYS: usize = 4;
 pub const TRAVEL_UM: u16 = 3500;
